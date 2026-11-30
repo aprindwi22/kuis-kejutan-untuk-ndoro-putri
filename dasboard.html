@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Davina 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="stars"></div>
+  <div id="balloons"></div>
+  <canvas id="fx"></canvas>
+
+  <!-- ============ KUIS PEMBUKA ============ -->
+  <section id="quiz" class="quiz">
+    <div class="quiz-card">
+      <p class="quiz-tag" id="quizTag"></p>
+      <div class="quiz-progress"><div id="quizBar"></div></div>
+      <p class="quiz-count" id="quizCount"></p>
+      <h2 class="quiz-q" id="quizQ"></h2>
+      <div class="quiz-opts" id="quizOpts"></div>
+      <p class="quiz-msg" id="quizMsg"></p>
+    </div>
+  </section>
+
+  <!-- ============ INTRO: KUE & LILIN ============ -->
+  <section id="intro" class="intro">
+    <p class="intro-top">Sebelum mulai, ada satu hal...</p>
+
+    <div class="cake" id="cake">
+      <div class="candles">
+        <div class="candle"><i class="flame"></i></div>
+        <div class="candle"><i class="flame"></i></div>
+        <div class="candle"><i class="flame"></i></div>
+      </div>
+      <div class="layer top"></div>
+      <div class="layer bottom"></div>
+      <div class="plate"></div>
+    </div>
+
+    <h1 class="intro-title">Make a wish, lalu tiup lilinnya</h1>
+    <button id="blowBtn" class="btn">Tiup Lilin 🕯️</button>
+  </section>
+
+  <!-- ============ KONTEN UTAMA ============ -->
+  <main id="main" class="main hidden">
+
+    <section class="hero">
+      <p class="hero-small">Happy Birthday</p>
+      <div class="age"><span id="ageNum">23</span></div>
+      <h1 class="hero-name" id="heroName">Davina Resita Yuana Putri</h1>
+      <p class="typed" id="typed"></p>
+      <a href="#pesan" class="scroll-hint">scroll <span>↓</span></a>
+    </section>
+
+    <section id="pesan" class="section reveal">
+      <h2 class="title">Untukmu</h2>
+      <div class="card letter" id="messageCard"></div>
+    </section>
+
+    <section class="section reveal">
+      <h2 class="title">Kenangan Kita</h2>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section class="section reveal">
+      <h2 class="title">Cerita Kita</h2>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section class="section reveal">
+      <h2 class="title">Doa di Umur Baru</h2>
+      <p class="hint">Ketuk kartunya satu per satu</p>
+      <div class="wishes" id="wishes"></div>
+    </section>
+
+    <section class="section reveal final">
+      <h2 class="title">Hadiah Terakhir</h2>
+      <p class="hint">Yang ini paling spesial...</p>
+      <button id="surpriseBtn" class="btn btn-big">Buka Hadiahmu 🎁</button>
+      <div class="secret hidden" id="secret">
+        <h3 id="secretTitle"></h3>
+        <p id="secretText"></p>
+      </div>
+    </section>
+        <section class="section reveal">
+      <h2 class="title">Pesan Video</h2>
+      <p class="hint">Ketuk untuk memutar</p>
+      <div class="video-wrap">
+        <video id="memVideo" controls playsinline preload="metadata" poster="6.jpg">
+          <source src="video1.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </section>
+
+    <footer class="footer">Dibuat dengan penuh sayang, khusus untuk Davina Resita Yuana Putri🥳</footer>
+  </main>
+
+  <div id="lightbox" class="lightbox hidden">
+    <span class="lb-close" id="lbClose">&times;</span>
+    <img id="lbImg" alt="Foto" />
+    <p id="lbCap"></p>
+  </div>
+
+  <audio id="bgm" loop src="22.mp3"></audio>
+  <button id="musicBtn" class="music-btn hidden" title="Musik">♫</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
